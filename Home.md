@@ -5,7 +5,7 @@
 In your HTML add the link tag available in the [README.md](https://github.com/ErnGusMik/hackathon-design-stylesheet#readme) into your website's `<head>`.
 It will look something like this: 
 ```html
-<link rel="stylesheet" src="https://erngusmik.github.io/hackathon-design-stylesheet/css/v1.0.0/hackathon-styles.css">
+<link rel="stylesheet" src="https://erngusmik.github.io/hackathon-design-stylesheet/css/<VERSION>/hackathon-styles.css">
 ```
 You could also choose to download the stylesheet and use it that way.<br />
 Feel free to edit it to your liking. <br />
