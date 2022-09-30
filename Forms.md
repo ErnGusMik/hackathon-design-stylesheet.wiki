@@ -1,4 +1,4 @@
-** Input fields, labels, messages, and more. **
+**Input fields, labels, messages, and more.**
 
 ## Default
 By default, input fields have a white border, gray placeholder and white values. Inputs need to be styled with the `input` class, selects with `input-select` and textareas with `input-textarea`. Their borders turn the primary colour when clicked.
